@@ -1,4 +1,13 @@
-# agy-auto-compact
+# agy-auto-compact (Archived)
+
+> **Deprecated / archived:** Antigravity (`agy`) support now lives in **[STRML/harness-cache-warmer](https://github.com/STRML/harness-cache-warmer)** (formerly `STRML/cc-cache-warmer`), which unifies Claude Code and `agy` into one plugin with `compact` and `handoff` modes, native `agy` plugin packaging, and `cmux`/`herdr`/`hc`/`tmux` support.
+>
+> **Migration:**
+> 1. Remove the `"auto-compact"` block from `~/.gemini/config/hooks.json` and delete `~/.local/bin/agy-auto-compact`.
+> 2. Install the replacement: `agy plugin install https://github.com/STRML/harness-cache-warmer` (or symlink a local clone into `~/.gemini/config/plugins/harness-cache-warmer`).
+> 3. Existing `AGY_AUTO_COMPACT_*` env vars still work, or configure `~/.config/harness-cache-warmer/config.json`.
+
+---
 
 Idle auto-compact (and optional cache-warming) hook for Antigravity CLI (`agy`), ported from [STRML/cc-cache-warmer](https://github.com/STRML/cc-cache-warmer).
 
