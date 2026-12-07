@@ -1,0 +1,25 @@
+{
+  "auto-compact": {
+    "PreInvocation": [
+      {
+        "command": "~/.local/bin/agy-auto-compact PreInvocation",
+        "timeout": 5,
+        "type": "command"
+      }
+    ],
+    "SessionEnd": [
+      {
+        "command": "~/.local/bin/agy-auto-compact SessionEnd",
+        "timeout": 5,
+        "type": "command"
+      }
+    ],
+    "Stop": [
+      {
+        "command": "~/.local/bin/agy-auto-compact Stop",
+        "timeout": 5,
+        "type": "command"
+      }
+    ]
+  }
+}
